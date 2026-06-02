@@ -1,0 +1,41 @@
+Algorithm for Sum of Distinct Elements
+Step 1: Start:
+Step 2: Input:
+Set1 = [3, 1, 7, 9]
+Set2 = [2, 4, 1, 9, 3]
+
+sum ← 0
+
+Step 2: Check elements of Set1
+Code: For i ← 0 to length(Set1)-1 do
+    found ← False
+
+    For j ← 0 to length(Set2)-1 do
+        If Set1[i] = Set2[j] then
+            found ← True
+        End If
+    End For
+
+    If found = False then
+        sum ← sum + Set1[i]
+    End If
+End For
+
+Step 3: Check elements of Set2
+Code: For i ← 0 to length(Set2)-1 do
+    found ← False
+
+    For j ← 0 to length(Set1)-1 do
+        If Set2[i] = Set1[j] then
+            found ← True
+        End If
+    End For
+
+    If found = False then
+        sum ← sum + Set2[i]
+    End If
+End For
+
+Print sum
+
+Step 4: End Algorithm

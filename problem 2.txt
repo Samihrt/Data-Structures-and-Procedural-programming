@@ -1,0 +1,29 @@
+Algorithm to check for Orthogonal Vectors
+
+Step 1: Start
+Step 2: Input number_of_pairs
+Code: For k ← 1 to number_of_pairs do
+
+    Read n
+
+    Declare v1[n], v2[n]
+
+    For i ← 0 to n-1 do
+        Read v1[i]
+    End For
+
+    For i ← 0 to n-1 do
+        Read v2[i]
+    End For
+
+    Call Dot_Product(v1, v2, n, ps)
+
+    If ps = 0 then
+        Print "Vectors are Orthogonal"
+    Else
+        Print "Vectors are Not Orthogonal"
+    End If
+
+End For
+
+Step 3: End Algorithm
